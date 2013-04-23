@@ -9,7 +9,7 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
 
 3. Open the pom.xml file to define the new dependency (cytoscape-wikipathways-app/wikipathways.app/pom.xml)
 
-4. Add new dependency in pom.xml file (within the dependencies tag) - groupId = org.pathvisio, artifactId = pathvisio-core<br>
+4. Add new dependency in pom.xml file (within the dependencies tag) - groupId = org.pathvisio, artifactId = pathvisio-core, optional has to be true!<br>
 ```xml
 <dependency>
     <groupId>prefix</groupId>
@@ -18,6 +18,18 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
     <optional>true</optional>
 </dependency>
 ```
+
+5. Add dependency to Maven shading plugin to make sure it is included in the resulting jar (search for maven-shade-plugin) - add include line to existing configuration artifact set.<br>
+```xml
+<configuration>
+    <artifactSet>
+       <includes>
+          **<include>prefix:jar-name</include>**
+       </includes>
+    </artifactSet>
+</configuration>
+```
+
 
 1) add jar in localRepo
 

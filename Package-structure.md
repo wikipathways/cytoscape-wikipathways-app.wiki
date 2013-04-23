@@ -6,7 +6,7 @@ Currently the package structure is main.java.org.cytoscape.wikipathways.app.
 * export of GPML file
 * webservice connection to search, browse and open pathways from WikiPathways
 * visual style for WikiPathways pathways in Cytoscape
-* data model
+* data model - for pathway and network view
 * properties and settings
 * dialogs
 * actions

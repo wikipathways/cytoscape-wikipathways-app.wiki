@@ -5,4 +5,4 @@ Here we will provide documentation, tutorials and development details for the Wi
 * [How to set up the project in Eclipse?](wiki/Eclipse-setup)
 * [How to add a new dependency as a local jar file?](wiki/Add-local-dependency)
 * [How to run WikiPathways-app with Cytoscape 3?](wiki/Run-WikiPathways-app)
-* Troubleshooting.
+* [Troubleshooting.](wiki/Troubleshooting)

@@ -17,12 +17,12 @@ Test structure with JUnit tests should be in test.java.org.cytoscape.wikipathway
 
 Suggestion:
 * org.cytoscape.wikipathways.app -> API for other apps
-* org.cytoscape.wikipathways.internal -> Activator
-* org.cytoscape.wikipathways.internal.actions -> action classes
-* org.cytoscape.wikipathways.internal.data -> data model
-* org.cytoscape.wikipathways.internal.dialogs -> dialogs for the plugin
-* org.cytoscape.wikipathways.internal.export -> export functionality
-* org.cytoscape.wikipathways.internal.import -> import functionality
-* org.cytoscape.wikipathways.internal.utils -> properties and settings
-* org.cytoscape.wikipathways.internal.visual -> visual style and mapping 
-* org.cytoscape.wikipathways.internal.webservice -> webservice code
+* org.cytoscape.wikipathways.app.internal -> Activator
+* org.cytoscape.wikipathways.app.internal.actions -> action classes
+* org.cytoscape.wikipathways.app.internal.data -> data model
+* org.cytoscape.wikipathways.app.internal.dialogs -> dialogs for the plugin
+* org.cytoscape.wikipathways.app.internal.export -> export functionality
+* org.cytoscape.wikipathways.app.internal.import -> import functionality
+* org.cytoscape.wikipathways.app.internal.utils -> properties and settings
+* org.cytoscape.wikipathways.app.internal.visual -> visual style and mapping 
+* org.cytoscape.wikipathways.app.internal.webservice -> webservice code

@@ -30,8 +30,5 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
 </configuration>
 ```
 6. Run Maven install and check output<br>
-`mvn install`
+`mvn install` ->
 `[INFO] Including prefix:jar-name:version in the shaded jar.`
-
-
-6) run mvn install and see if the jar gets included

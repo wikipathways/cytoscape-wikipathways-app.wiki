@@ -10,3 +10,17 @@ Currently the package structure is main.java.org.cytoscape.wikipathways.app (may
 * properties and settings
 * dialogs
 * actions
+
+***
+
+Suggestion:
+org.cytoscape.wikipathways.app -> API for other apps
+org.cytoscape.wikipathways.internal -> Activator
+org.cytoscape.wikipathways.internal.actions -> action classes
+org.cytoscape.wikipathways.internal.data -> data model
+org.cytoscape.wikipathways.internal.dialogs -> dialogs for the plugin
+org.cytoscape.wikipathways.internal.export -> export functionality
+org.cytoscape.wikipathways.internal.import -> import functionality
+org.cytoscape.wikipathways.internal.utils -> properties and settings
+org.cytoscape.wikipathways.internal.visual -> visual style and mapping 
+org.cytoscape.wikipathways.internal.webservice -> webservice code

@@ -9,7 +9,7 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
 
 3. Open the pom.xml file to define the new dependency (cytoscape-wikipathways-app/wikipathways.app/pom.xml)
 
-4. Add new dependency in pom.xml file (within the dependencies tag)<br>
+4. Add new dependency in pom.xml file (within the dependencies tag) - groupId = org.pathvisio, artifactId = pathvisio-core<br>
 ```xml
 <dependency>
     <groupId>prefix</groupId>

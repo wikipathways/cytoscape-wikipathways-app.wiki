@@ -29,16 +29,9 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
     </artifactSet>
 </configuration>
 ```
+6. Run Maven install and check output<br>
+`mvn install`
+`[INFO] Including prefix:jar-name:version in the shaded jar.`
 
-
-1) add jar in localRepo
-
-2) add one line in localsetup.sh (compare to org.pathvisio.core.jar as an example) and run localsetup.sh
-
-3) go to wikipathways.app/pom.xml
-
-4) add dependency under dependencies (again use org.pathvisio:pathvisio-core) as an example
-
-5) add artifact in plugin: maven-shade-plugin - in configuration
 
 6) run mvn install and see if the jar gets included

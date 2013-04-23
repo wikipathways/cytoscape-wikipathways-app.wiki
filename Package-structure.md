@@ -1,6 +1,6 @@
 ### WikiPathways app package structure
 
-Currently the package structure is main.java.org.cytoscape.wikipathways.app (maybe we should get rid of the main.java?).
+Currently the package structure is main.java.org.cytoscape.wikipathways.app.
 
 * import of GPML file
 * export of GPML file
@@ -10,6 +10,8 @@ Currently the package structure is main.java.org.cytoscape.wikipathways.app (may
 * properties and settings
 * dialogs
 * actions
+
+Test structure with JUnit tests should be in test.java.org.cytoscape.wikipathways.app
 
 ***
 

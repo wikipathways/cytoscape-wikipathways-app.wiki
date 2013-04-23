@@ -19,10 +19,10 @@ Suggestion:
 * org.cytoscape.wikipathways.app -> API for other apps
 * org.cytoscape.wikipathways.app.internal -> Activator
 * org.cytoscape.wikipathways.app.internal.actions -> action classes
-* org.cytoscape.wikipathways.app.internal.data -> data model
 * org.cytoscape.wikipathways.app.internal.dialogs -> dialogs for the plugin
 * org.cytoscape.wikipathways.app.internal.export -> export functionality
 * org.cytoscape.wikipathways.app.internal.import -> import functionality
+* org.cytoscape.wikipathways.app.internal.model -> data model
 * org.cytoscape.wikipathways.app.internal.utils -> properties and settings
 * org.cytoscape.wikipathways.app.internal.visual -> visual style and mapping 
 * org.cytoscape.wikipathways.app.internal.webservice -> webservice code

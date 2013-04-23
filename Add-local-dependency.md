@@ -4,8 +4,20 @@ Before adding a dependency make sure that it is not available in a [Maven reposi
 `cp dependency.jar cytoscape-wikipathways-app/localRepo/`
 
 2. Add line in localsetup.sh file to install dependency locally<br>
-`mvn install:install-file -Dfile={path-to-app-directory}/cytoscape-wikipathways-app/localRepo/dependency.jar`<br>
+`mvn install:install-file -Dfile={path-to-app-directory}/cytoscape-wikipathways-app/localRepo/dependency.jar`<br>Then run the local setup script.<br>
 `./localsetup.sh`
+
+3. Open the pom.xml file to define the new dependency (cytoscape-wikipathways-app/wikipathways.app/pom.xml)
+
+4. Add new dependency in pom.xml file (within the dependencies tag)<br>
+```xml
+<dependency>
+    <groupId>prefix</groupId>
+    <artifactId>jar-name</artifactId>
+    <version>version</version>
+    <optional>true</optional>
+</dependency>
+```
 
 1) add jar in localRepo
 

@@ -2,10 +2,10 @@
 
 1. Install Git and Maven on your computer
 
-2. Set up local copy of the repository with: 
+2. Set up local copy of the repository with: <br>
 `git clone https://github.com/wikipathways/cytoscape-wikipathways-app.git`
 
-3. Go in new repository and add dependencies to local Maven repository
+3. Go in new repository and add dependencies to local Maven repository<br>
 `./localsetup.sh`
 
 4. Go into wikipathway.app directory and make the first Maven install (this may take a while because it has to download all dependencies)
@@ -13,7 +13,6 @@
 
 5. Open Eclipse and install Maven plugin
 
-6. Import project into Eclipse
-
+6. Import project into Eclipse<br>
 `File -> Import -> Maven -> Existing Maven Projects -> Select cytoscape-wikipathways-app directory`
 

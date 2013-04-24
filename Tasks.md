@@ -4,7 +4,7 @@
 
 2b) Network model and view -> Tina
 
-3) Webservice connection -> Tina
+3) Webservice connection (make sure only analysis collection is used) -> Tina
 
 4) Unification step (BridgeDb webservice) - Ensembl for GeneProduct and Protein, HMDB for metabolites -> Alex
 

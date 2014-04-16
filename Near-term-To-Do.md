@@ -7,3 +7,4 @@
 * Export to GPML
 * Option to merge into current network view
 * Use annotations for labels, states, groups, etc.
+* Fix bug to prevent network collections from having the same name

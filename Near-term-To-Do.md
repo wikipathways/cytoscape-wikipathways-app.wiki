@@ -8,3 +8,4 @@
 * Option to merge into current network view
 * Use annotations for labels, states, groups, etc.
 * Fix bug to prevent network collections from having the same name. (Not possible to import data onto a network collection if it has the same name as another.)
+* In GpmlReaderTask, properly implement getNetworks() and buildCyNetworkView().

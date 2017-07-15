@@ -1,4 +1,11 @@
+
 ### How to run WikiPathways-app with Cytoscape 3
+
+This is now an app available through the convention AppStore update process.  Open the AppManager in Cytoscape and pick Wikipathways from the list of available apps in the store.
+
+### DEPRECATED:
+
+How to run WikiPathways-app with Cytoscape 3
 
 1. Download [Cytoscape 3](http://www.cytoscape.org/download.html)
 

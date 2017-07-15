@@ -2,6 +2,7 @@
 
 Here we will provide documentation, tutorials and development details for the WikiPathways app for Cytoscape.
 
+* [How to set up the project?](wiki/Setup)
 * [How to set up the project in Eclipse?](wiki/Eclipse-setup)
 * [How to add a new dependency as a local jar file?](wiki/Add-local-dependency)
 * [How to run WikiPathways-app with Cytoscape 3?](wiki/Run-WikiPathways-app)

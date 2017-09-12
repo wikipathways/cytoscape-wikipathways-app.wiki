@@ -6,4 +6,3 @@
 * in webservice dialog - right click on search result - add to network view option
 * Export to GPML
 * Option to merge into current network view
-* Use annotations for labels, states, groups, etc.

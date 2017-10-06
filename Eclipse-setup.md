@@ -8,7 +8,7 @@
 3. Go in new repository and add dependencies to local Maven repository by running the local setup script.<br>
 `./localsetup.sh`
 
-4. Go into wikipathway.app directory and make the first Maven install (this may take a while because it has to download all dependencies)
+4. Make the first Maven install (this may take a while because it has to download all dependencies)
 `mvn install`
 
 5. Open Eclipse and install Maven plugin
